@@ -1,5 +1,6 @@
 package com.healthdesk.model;
 
+import java.time.LocalDateTime;
 import jakarta.persistence.*;
 import lombok.Data;
 import lombok.NoArgsConstructor;

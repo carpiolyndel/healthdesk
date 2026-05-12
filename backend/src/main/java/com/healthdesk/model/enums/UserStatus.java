@@ -1,4 +1,4 @@
-package main.java.com.healthdesk.model.enums;
+package com.healthdesk.model.enums;
 
 public enum UserStatus {
     Active, Inactive

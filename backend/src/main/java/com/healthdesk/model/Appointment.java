@@ -1,4 +1,4 @@
-package main.java.com.healthdesk.model;
+package com.healthdesk.model;
 
 import jakarta.persistence.*;
 import lombok.Data;
@@ -35,7 +35,7 @@ public class Appointment {
     private String time;
     
     @Enumerated(EnumType.STRING)
-    private AppointmentStatus status = AppointmentStatus.scheduled;
+    private AppointmentStatus status = AppointmentStatus.SCHEDULED;
     
     private String reason;
     
