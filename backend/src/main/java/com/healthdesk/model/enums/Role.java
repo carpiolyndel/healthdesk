@@ -1,4 +1,4 @@
-package main.java.com.healthdesk.model;
+package com.healthdesk.model.enums;
 
 public enum Role {
     ADMIN, DOCTOR, NURSE, STAFF

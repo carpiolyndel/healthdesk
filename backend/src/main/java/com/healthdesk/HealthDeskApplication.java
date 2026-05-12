@@ -1,4 +1,4 @@
-package main.java.com.healthdesk;
+package com.healthdesk;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

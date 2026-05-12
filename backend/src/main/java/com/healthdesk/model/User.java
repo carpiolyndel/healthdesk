@@ -1,4 +1,4 @@
-package main.java.com.healthdesk.model;
+package com.healthdesk.model;
 
 import jakarta.persistence.*;
 import lombok.Data;
